@@ -1,0 +1,7 @@
+{
+  "name": "amrAi/Udvob Learning Platform",
+  "description": "A high-end, secure video learning platform with advanced player controls, developer mode for UI experimentation, and multi-theme support.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
